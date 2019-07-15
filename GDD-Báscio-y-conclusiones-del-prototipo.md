@@ -1,4 +1,4 @@
-Welcome to the Tangu- wiki!
+
 **# Documento de diseño del juego**
 
 Mandato
